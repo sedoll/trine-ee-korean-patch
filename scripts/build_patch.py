@@ -74,7 +74,7 @@ def main() -> int:
 
         for compiler, out_file in [(luac32, out_lub32), (luac64, out_lub64)]:
             res = subprocess.run(
-                [str(compiler), "-o", str(out_file), str(lua_path)],
+                [str(compiler), "-s", "-o", str(out_file), str(lua_path)],
                 capture_output=True,
                 text=True,
             )

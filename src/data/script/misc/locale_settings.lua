@@ -8,33 +8,33 @@ local thisModule = _M
 all_languages = 
 {
 	  { id = "en", nativeName = "English", englishName = "English", audioName = "english_us_/" }
+	, { id = "ko", nativeName = "Korean", englishName = "Korean", audioName = "english_us_/", useCompatibilityFont3 = true }
 	, { id = "de", nativeName = "Deutsch", englishName = "German", audioName = "german/" }
 	, { id = "fr", nativeName = "Français", englishName = "French", audioName = "french_france_/" }
 	, { id = "es", nativeName = "Español", englishName = "Spanish", audioName = "spanish_spain_/" }
 	, { id = "it", nativeName = "Italiano", englishName = "Italian", audioName = "italian/" }
-	, { id = "ko", nativeName = "한국어", englishName = "Korean", audioName = "english_us_/", useCompatibilityFont3 = true }
 }
 
 -- list of supported gui languages
 all_guiLocaleLanguages = 
 {
 	"en"
+	, "ko"
 	, "de"
 	, "fr"
 	, "es"
 	, "it"
-	, "ko"
 }
 
 -- list of supported subtitling languages
 all_subtitleLocaleLanguages = 
 {
 	"en"
+	, "ko"
 	, "de"
 	, "fr"
 	, "es"
 	, "it"
-	, "ko"
 }
 	
 -- list of supported audio languages
@@ -82,18 +82,18 @@ function initLanguagesPerPlatformOrBuild()
 	if platformModule:isPlatformWindows() or platformModule:isPlatformOSX() or platformModule:isPlatformLinux() then
 		if FB_BUILD == "FB_FINAL_RELEASE" then
 			-- Steam and non-steam has all languages
-			tmplanguages =					{"en", "de", "fr", "es", "it", "ko"}
-			tmpguiLocaleLanguages =			{"en", "de", "fr", "es", "it", "ko"}
-			tmpsubtitleLocaleLanguages =	{"en", "de", "fr", "es", "it", "ko"}
+			tmplanguages =					{"en", "ko", "de", "fr", "es", "it"}
+			tmpguiLocaleLanguages =			{"en", "ko", "de", "fr", "es", "it"}
+			tmpsubtitleLocaleLanguages =	{"en", "ko", "de", "fr", "es", "it"}
 			tmpaudioLanguages =				{"en", "de", "fr", "es", "it"}
 		else
 			-- If not final release, just use all available languages. E.g. in Editor we want to be able to configure all languages
 			useAllAvailableLanguages = true;
 		end
 	else
-		tmplanguages =					{"en", "de", "fr", "es", "it", "ko"}
-		tmpguiLocaleLanguages =			{"en", "de", "fr", "es", "it", "ko"}
-		tmpsubtitleLocaleLanguages =	{"en", "de", "fr", "es", "it", "ko"}
+		tmplanguages =					{"en", "ko", "de", "fr", "es", "it"}
+		tmpguiLocaleLanguages =			{"en", "ko", "de", "fr", "es", "it"}
+		tmpsubtitleLocaleLanguages =	{"en", "ko", "de", "fr", "es", "it"}
 		tmpaudioLanguages =				{"en", "de", "fr", "es", "it"}
 	end
 	

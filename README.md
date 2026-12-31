@@ -31,7 +31,7 @@
      C:\Program Files (x86)\Steam\steamapps\common\Trine\_enchanted_edition_\patch8.fbq
      ```
 4. 게임을 실행한 뒤, **Help & Options → Settings → Language Settings** (언어 설정) 메뉴에서:
-   - **Subtitles and Menus (자막 및 메뉴)**: `한국어`
+   - **Subtitles and Menus (자막 및 메뉴)**: `Korean` (목록에서 `English` 바로 아래에 표시됩니다)
    - **Subtitles (자막)**: `On (켜기)`
    로 설정합니다. (음성 언어는 `English` 등 원하는 언어로 유지하세요.)
 
