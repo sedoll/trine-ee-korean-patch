@@ -44,6 +44,25 @@
 
 ---
 
+## 패치 주의사항
+
+1. **런처가 아닌 '게임 내' 언어 설정에서 선택해야 합니다**
+   - 게임 실행 전 나타나는 런처(`trine1_launcher.exe`)의 `Language` 드롭다운 목록은 실행 파일에 고정되어 있어 `Korean`이 표시되지 않습니다.
+   - 런처에서는 **`English` 그대로 두고 게임을 시작**한 뒤, 인게임 **Help & Options → Settings → Language Settings → Subtitles and Menus**에서 `English` 바로 아래의 **`Korean`**을 선택해 주세요.
+2. **한글 설정 후 런처의 Language 드롭다운을 변경하지 마세요**
+   - 이미 한글로 설정한 상태에서 이후 런처의 `Language` 드롭다운을 다른 언어로 변경하면 설정 파일(`%APPDATA%\Trine1\options.txt`)이 덮어씌워져 영어나 해당 언어로 되돌아갑니다.
+3. **Trine Enchanted Edition (`_enchanted_edition_`) 전용입니다**
+   - 구버전 오리지널 *Trine (2009)* 루트 폴더가 아닌 **`Trine\_enchanted_edition_`** 폴더에 `patch8.fbq`를 넣어야 정상 동작합니다.
+   - 또한 내장 한글 폰트(`NanumGothic`)가 포함된 최신 Steam 버전(`patch7.fbq`가 존재하는 v2.12+ / v2.13)을 기준으로 제작되었습니다.
+4. **음성 언어는 기존 언어(영어 등)를 유지하세요**
+   - 본 패치는 한국어 UI와 자막을 제공하며 한국어 더빙은 포함하지 않습니다. `Audio Language`는 `English` 등 원하시는 음성 언어로 유지해 주세요.
+5. **Steam 게임 업데이트 / 재설치 시**
+   - 공식 업데이트로 `patch8.fbq` 이상의 파일이 추가되거나 게임을 완전히 삭제 후 재설치할 경우 패치 파일을 다시 적용하거나 최신 릴리스를 확인해 주세요.
+6. **멀티플레이어 이용 시**
+   - 본 패치는 로컬라이제이션 텍스트 및 로딩 화면 버튼 위치(`loading_window.lua`)만 포함하므로 싱글플레이는 물론 온라인 멀티플레이에도 지장이 없으나, 버전 불일치 경고가 뜰 경우 `patch8.fbq`를 잠시 제거해 확인해 주세요.
+
+---
+
 ## 제거 방법
 
 `_enchanted_edition_\patch8.fbq` 파일만 삭제하면 원래 상태로 완전히 복구됩니다.
@@ -74,8 +93,9 @@ trine-ee-korean-patch/
 │   └── build_patch.py                     # .lua -> .lub/.x64.lub 컴파일 및 patch8.fbq 패키징
 └── src/
     └── data/
-        ├── script/misc/
-        │   └── locale_settings.lua        # 한국어(ko) 언어 및 CompatibilityFont3 등록
+        ├── script/
+        │   ├── misc/locale_settings.lua   # 한국어(ko) 언어 및 CompatibilityFont3 등록
+        │   └── gui/menu/loading_window.lua # 로딩 화면 건너뛰기 버튼과 자막 겹침 방지
         └── locale/
             ├── gui/ko/                    # GUI 한국어 번역 소스 (.lua, 73개 파일)
             └── subtitles/ko/
