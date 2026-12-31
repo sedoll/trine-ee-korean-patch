@@ -46,6 +46,8 @@
 
 ## 패치 주의사항
 
+> **비공식 팬 패치입니다. 사용에 따른 책임은 사용자에게 있습니다.**
+
 1. **런처가 아닌 '게임 내' 언어 설정에서 선택해야 합니다**
    - 게임 실행 전 나타나는 런처(`trine1_launcher.exe`)의 `Language` 드롭다운 목록은 실행 파일에 고정되어 있어 `Korean`이 표시되지 않습니다.
    - 런처에서는 **`English` 그대로 두고 게임을 시작**한 뒤, 인게임 **Help & Options → Settings → Language Settings → Subtitles and Menus**에서 `English` 바로 아래의 **`Korean`**을 선택해 주세요.
