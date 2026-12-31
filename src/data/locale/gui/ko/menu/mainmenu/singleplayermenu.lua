@@ -1,0 +1,32 @@
+-- FILENAME: /data/locale/gui/ko/menu/mainmenu/singleplayermenu.lua
+-- Trine Enchanted Edition Korean Localization (UTF-8)
+
+headerSinglePlayerGame = "싱글 플레이어 게임"
+headerSinglePlayerGameWithProfileNamePrefix = "싱글 플레이어 게임 - "
+headerLevelSelection = "스테이지 선택"
+headerLevelSelectionPrefix = "스테이지 선택 (사용 중: "
+headerLevelSelectionPostfix = ")"
+maxValueSeparator = "/"
+infoLevelExperience = "스테이지 경험치: "
+infoMonsterExperience = "몬스터 경험치: "
+infoUnlockedSecrets = "잠금 해제한 비밀: "
+infoPuzzlePiecesFound = "발견한 비밀 스테이지 조각: "
+infoTotalLevelExperience = "총 스테이지 경험치: "
+infoTotalMonsterExperience = "총 몬스터 경험치: "
+infoHardHCCompleted = "어려움 난이도 완료"
+infoMysteryBottles = "신비한 병: "
+infoCurrentDifficulty = "현재 난이도: "
+infoPuzzleAssistant = "퍼즐 도우미: "
+infoUnknownDueToLocked = "-"
+buttonChangeProfile = "저장 슬롯 선택"
+buttonChangeSettings = "설정 변경"
+buttonChangeLevel = "스테이지 변경"
+latestSave = "최근 저장"
+select = "선택"
+start = "시작"
+saveSlot = "저장 슬롯"
+delete = "삭제"
+nextMenu = "다음"
+players = "플레이어"
+
+-- FILE END
